@@ -1,0 +1,37 @@
+#!/bin/bash
+
+echo "======================================================================"
+echo "SimpleLang Claude Translation - Interactive Demo"
+echo "======================================================================"
+echo ""
+echo "This demo shows how Claude translates natural language to SimpleLang"
+echo ""
+echo "Press Enter to start..."
+read
+
+echo ""
+echo "Running quick demo..."
+echo ""
+python3 quick_demo.py
+
+echo ""
+echo ""
+echo "======================================================================"
+echo "Demo completed successfully!"
+echo "======================================================================"
+echo ""
+echo "What was demonstrated:"
+echo "  ✓ English natural language → SimpleLang translation"
+echo "  ✓ Chinese natural language → SimpleLang translation"
+echo "  ✓ Automatic plural → singular conversion"
+echo "  ✓ Syntax error correction"
+echo "  ✓ Command execution"
+echo ""
+echo "API Configuration:"
+echo "  • Provider: Yunwu AI (https://yunwu.ai/)"
+echo "  • Model: claude-haiku-4-5-20251001"
+echo "  • Base URL: https://yunwu.ai/v1"
+echo ""
+echo "Try it yourself:"
+echo "  python3 interactive.py"
+echo ""

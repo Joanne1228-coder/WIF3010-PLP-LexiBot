@@ -1,0 +1,49 @@
+# Natural Language Examples for SimpleLang
+# These examples demonstrate how the LLM fallback translates natural language to valid grammar commands
+# To use these, run: python main.py
+# Then copy and paste each example into the interactive prompt
+
+# Example 1: Creating records
+Add a new student called Alice to the class
+-> Expected translation: create student named Alice
+
+# Example 2: Viewing data
+I want to see a list of everyone who scored more than 80
+-> Expected translation: show all student where score is greater than 80
+
+# Example 3: Updating records
+Change Bob's mark to 95
+-> Expected translation: update student named Bob set mark = 95
+
+# Example 4: Deleting records
+Remove the record for ID 55
+-> Expected translation: delete record with id 55
+
+# Example 5: Mathematical operations
+Calculate the sum of 15 and 27
+-> Expected translation: what is 15 plus 27
+
+# Example 6: Counting queries
+How many students have a grade above 60?
+-> Expected translation: how many student where grade is greater than 60
+
+# Example 7: More complex creation
+Register a new student with the name Charlie
+-> Expected translation: create student named Charlie
+
+# Example 8: Filtering and sorting
+Show me all students sorted by their scores
+-> Expected translation: show all student sorted by score
+
+# Example 9: Conditional updates
+Update the grade to 85 for the student named David
+-> Expected translation: update student named David set grade = 85
+
+# Example 10: Simple arithmetic
+What's the result of 100 minus 45?
+-> Expected translation: what is 100 minus 45
+
+# Note: These natural language commands will only work if:
+# 1. You have set the OPENAI_API_KEY environment variable
+# 2. You run main.py in interactive mode
+# 3. The LLM successfully translates your input to valid grammar
